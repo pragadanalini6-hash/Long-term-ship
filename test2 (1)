@@ -1,0 +1,300 @@
+{
+  "metadata": {
+    "kernelspec": {
+      "name": "xpython",
+      "display_name": "Python 3.13 (XPython)",
+      "language": "python"
+    },
+    "language_info": {
+      "codemirror_mode": {
+        "name": "ipython",
+        "version": 3
+      },
+      "file_extension": ".py",
+      "mimetype": "text/x-python",
+      "name": "python",
+      "nbconvert_exporter": "python",
+      "pygments_lexer": "ipython3",
+      "version": "3.13.1"
+    }
+  },
+  "nbformat_minor": 5,
+  "nbformat": 4,
+  "cells": [
+    {
+      "id": "0d7ab2f8-db0e-4bd2-9c86-55207c34c3c4",
+      "cell_type": "code",
+      "source": "                                          SECTION  A",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [],
+      "execution_count": null
+    },
+    {
+      "id": "62fa96e7-18d3-4984-827f-084178705949",
+      "cell_type": "code",
+      "source": "1. \nname=input(\"enter your name:\")\nprint(name,\"Good Afternon\")",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdin",
+          "text": "enter your name: nalini\n"
+        },
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "nalini Good Afternon\n"
+        }
+      ],
+      "execution_count": 40
+    },
+    {
+      "id": "55c024c8-b9ee-48a1-8b8d-86516290706c",
+      "cell_type": "code",
+      "source": "",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [],
+      "execution_count": null
+    },
+    {
+      "id": "df8d9449-344d-4161-ba79-3ee1ec987a05",
+      "cell_type": "code",
+      "source": "2.\nstring = input(\"enter a string: \")\nif\" \"in string:\n    print(\"Double space detected!\")\nelse:\n    print(\"no double space found.\")\n    ",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdin",
+          "text": "enter a string:  nalini\n"
+        },
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "no double space found.\n"
+        }
+      ],
+      "execution_count": 41
+    },
+    {
+      "id": "e140ebd8-7aa8-4880-967b-5c88585b9301",
+      "cell_type": "code",
+      "source": "",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [],
+      "execution_count": null
+    },
+    {
+      "id": "7fe46378-8f65-4f20-acb3-f0db97a4be8a",
+      "cell_type": "code",
+      "source": "3.\na =(\"7,0,8,0,0,9\")\nprint(a.count(\"0\"))",
+      "metadata": {
+        "trusted": true,
+        "scrolled": true
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "3\n"
+        }
+      ],
+      "execution_count": 19
+    },
+    {
+      "id": "7121196a-0bcb-49fe-ab9f-0bd4b2b33ef2",
+      "cell_type": "code",
+      "source": "",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [],
+      "execution_count": null
+    },
+    {
+      "id": "7b457a70-bfb7-45db-be82-33f82cb0a718",
+      "cell_type": "code",
+      "source": "4.\na =(10, 20, 30)\nprint(a)\nprint(\"tuple is immutable\")",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "(10, 20, 30)\ntuple is immutable\n"
+        }
+      ],
+      "execution_count": 20
+    },
+    {
+      "id": "716f7e29-a9a2-4163-8562-acb52344425a",
+      "cell_type": "code",
+      "source": "",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [],
+      "execution_count": null
+    },
+    {
+      "id": "0b379af0-4ede-493a-b4ac-48e991c256e5",
+      "cell_type": "code",
+      "source": "5.\ns = set()\ns.add(20)\ns.add(20.0)\ns.add('20')\n\nprint(len(s))",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "2\n"
+        }
+      ],
+      "execution_count": 21
+    },
+    {
+      "id": "ee19b8bb-c4e2-44bf-bc8c-6cde81f0ac5b",
+      "cell_type": "code",
+      "source": "",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [],
+      "execution_count": null
+    },
+    {
+      "id": "166c76a0-22c4-4b5b-b2a7-0bd375404c98",
+      "cell_type": "code",
+      "source": "                                           SECTION  B",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [],
+      "execution_count": null
+    },
+    {
+      "id": "77cec8b2-3e35-4830-9eb2-624dd2b505a8",
+      "cell_type": "code",
+      "source": "10.a)\nmarks = [80, 60, 90, 50, 70, 85]\nmarks .sort()\nprint(marks)",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "[50, 60, 70, 80, 85, 90]\n"
+        }
+      ],
+      "execution_count": 24
+    },
+    {
+      "id": "79ca5e1e-2928-4950-aa82-6112b43319f5",
+      "cell_type": "code",
+      "source": "10.b)",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [],
+      "execution_count": null
+    },
+    {
+      "id": "5f5d21d3-3f96-4ca8-aed5-1f031fd5df6e",
+      "cell_type": "code",
+      "source": "a =[10, 20, 30, 40]\nprint( sum(a))",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "100\n"
+        }
+      ],
+      "execution_count": 32
+    },
+    {
+      "id": "9fd98834-b5a2-4b45-b7d3-fd9cb3e65e50",
+      "cell_type": "code",
+      "source": "",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [],
+      "execution_count": null
+    },
+    {
+      "id": "e01c85b7-a189-4994-8ffd-f7eecb97893b",
+      "cell_type": "code",
+      "source": "8)\nname = input(\"Enter name: \")\ndate = input(\"Enter date: \")\n\nprint(\"Date:\", date)\nprint(\"Dear\", name)\nprint(\"Good day!\")\nprint(\"Best wishes\")",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdin",
+          "text": "Enter name:  nalini\nEnter date:  18-12-2006\n"
+        },
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "Date: 18-12-2006\nDear nalini\nGood day!\nBest wishes\n"
+        }
+      ],
+      "execution_count": 50
+    },
+    {
+      "id": "a8349a77-dbb8-47a9-a42c-3ca87c69c596",
+      "cell_type": "code",
+      "source": "",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [],
+      "execution_count": null
+    },
+    {
+      "id": "b913d647-2428-4fb8-9262-0879d2e59fdc",
+      "cell_type": "code",
+      "source": "11.\nd =  {\n\"pani\" : \"water\",\n\"nam\" : \"name\",\n\"pado\" : \"read\",\n}\nword= input(\"enter a hindi word:\")\nif word in d:\n    print(\"english meaning :\",d[word])\nelse:\n    print(\"word is not found\")\n\n    ",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdin",
+          "text": "enter a hindi word: pani\n"
+        },
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "english meaning : water\n"
+        }
+      ],
+      "execution_count": 46
+    },
+    {
+      "id": "9393c1a0-9053-4460-9457-7683d8487294",
+      "cell_type": "code",
+      "source": "",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [],
+      "execution_count": null
+    }
+  ]
+}
